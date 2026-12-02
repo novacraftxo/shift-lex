@@ -1,2 +1,5 @@
 # shift-lex
-Lightweight Haskell utilities and helpers (shift-lex)
+
+Lightweight `Haskell` utilities maintained by @novacraftxo.
+
+- Focus: Building lightweight desktop and web utilities for everyday tasks.
